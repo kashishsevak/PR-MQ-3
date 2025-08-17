@@ -62,7 +62,7 @@
 }
 
 /* xs  */
-@media (max-width:565px) {
+@media (max-width:575px) {
     .container {
         max-width: 100%;
     }

@@ -303,7 +303,6 @@ header .topbar .dropdown-toggler:hover .dropdown-menu{
 
 .latest-photos .lp-img{
     position: relative;
-    overflow: hidden;
 }
 
 .latest-photos .lp-img .lp-img-wrapper{
