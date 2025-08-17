@@ -1,0 +1,87 @@
+/* xl  */
+@media (max-width:1399px) {
+    .container {
+        max-width: 1140px;
+    }
+}
+
+/* lg  */
+@media (max-width:1199px) {
+    .container {
+        max-width: 960px;
+    }
+}
+
+/* md  */
+@media (max-width:991px) {
+    .container {
+        max-width: 720px;
+    }
+
+    .d-md-none {
+        display: none;
+    }
+
+    .d-md-flex {
+        display: flex;
+    }
+
+    .col-md-6 {
+        width: 50%;
+    }
+
+    .col-md-12{
+        width: 100%;
+    }
+
+    .hero {
+        min-height: 100px;
+    }
+
+    .hero .search {
+        min-height: 100px;
+    }
+}
+
+/* sm  */
+@media (max-width:767px) {
+    .container {
+        max-width: 540px;
+    }
+
+    .latest-photos .btn-previous,
+    .latest-photos .btn-next {
+        font-size: 18px;
+        padding: 10px 20px;
+    }
+
+    .latest-photos ul li a {
+        font-size: 16px;
+        padding: 10px 15px;
+    }
+}
+
+/* xs  */
+@media (max-width:565px) {
+    .container {
+        max-width: 100%;
+    }
+
+    .col-xs-12 {
+        width: 100%;
+    }
+    .latest-photos .btn-previous,
+    .latest-photos .btn-next {
+        font-size: 16px;
+        padding: 6px 12px;
+    }
+
+    .latest-photos ul li a {
+        font-size: 14px;
+        padding: 6px 8px;
+    }
+
+    footer .copyright-content p{
+        font-size: 14px;
+    }
+}
